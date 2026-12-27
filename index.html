@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202020">
+  <meta name="description" content="Выездной ремонт спецтехники, изготовление РВД и диагностика перед покупкой в Санкт-Петербурге и Ленинградской области.">
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <title>Выездной сервис спецтехники — СПб и Ленинградская область</title>
+  <link rel="preload" href="./assets/fonts/oswald-600.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="./assets/hero.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#services">Перейти к услугам</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="Спецсервис — наверх">
+      <svg class="brand__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      <span>
+        <span class="brand__name">Спецсервис</span>
+        <span class="brand__meta">Выездной ремонт · СПб + ЛО</span>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Основная навигация">
+      <a href="#top">Главная</a>
+      <a href="#services">Услуги</a>
+      <a href="#process">Как работаем</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+
+    <a class="button button--small header-cta" href="#contact">Оставить заявку <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Мобильная навигация" data-mobile-menu hidden>
+      <a href="#top">Главная</a>
+      <a href="#services">Услуги</a>
+      <a href="#process">Как работаем</a>
+      <a href="#contact">Оставить заявку</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <img src="./assets/hero.webp" alt="" width="1536" height="1024" fetchpriority="high">
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__content page-shell">
+        <p class="hero__eyebrow">Ремонт <span>•</span> РВД <span>•</span> Диагностика</p>
+        <h1 id="hero-title">Ремонт спецтехники<br><span>с выездом на объект</span></h1>
+        <p class="hero__lead">Выезжаем на объект, в гараж или на площадку в Санкт-Петербурге и Ленинградской области.</p>
+        <div class="hero__actions">
+          <a class="button" href="#contact">Оставить заявку <span aria-hidden="true">↗</span></a>
+          <a class="hero__secondary" href="#services">Смотреть услуги <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <div class="hero__strip" aria-label="Основные направления">
+        <div class="page-shell">
+          <span>Ремонт гидравлики</span>
+          <span>РВД на выезде</span>
+          <span>Осмотр перед покупкой</span>
+          <span>СПб и Ленинградская область</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="page-shell">
+        <div class="section-heading">
+          <p class="overline">Ремонт и диагностика</p>
+          <h2 id="services-title">Наши услуги</h2>
+          <p>Работаем с экскаваторами, погрузчиками, кранами и другой спецтехникой.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-card__image">
+              <img src="./assets/hero.webp" alt="Мастер ремонтирует навесное оборудование экскаватора" width="1536" height="1024" loading="lazy">
+              <span>На месте</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Выездной ремонт</h3>
+              <p>Диагностика неисправности, ремонт гидравлики, гидравлических узлов и агрегатов на вашем объекте.</p>
+              <a href="#contact" data-service-choice="repair">Оставить заявку <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__image">
+              <img src="./assets/rvd.webp" alt="Рукава высокого давления в мобильной мастерской" width="1000" height="1500" loading="lazy">
+              <span>С выездом</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Изготовление РВД</h3>
+              <p>Изготовим и заменим рукава высокого давления на вашей технике с выездом к объекту.</p>
+              <a href="#contact" data-service-choice="rvd">Заказать РВД <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__image">
+              <img src="./assets/inspection.webp" alt="Специалист проверяет техническое состояние экскаватора" width="720" height="393" loading="lazy">
+              <span>До сделки</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Осмотр перед покупкой</h3>
+              <p>Выездная диагностика б/у спецтехники помогает выявить неисправности и оценить возможный ремонт.</p>
+              <a href="#contact" data-service-choice="diagnostics">Запросить осмотр <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section" id="process" aria-labelledby="process-title">
+      <div class="page-shell">
+        <div class="section-heading section-heading--left">
+          <p class="overline">Перед началом работы</p>
+          <h2 id="process-title">Как проходит выезд</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline__column">
+            <article class="step-card">
+              <span class="step-card__label">01 · Заявка</span>
+              <h3>Опишите задачу</h3>
+              <p>Выберите нужную услугу и расскажите, что случилось или какую технику нужно осмотреть.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-card__label">02 · Детали</span>
+              <h3>Уточните вводные</h3>
+              <p>Укажите тип техники, место нахождения и характер неисправности.</p>
+            </article>
+          </div>
+
+          <figure class="timeline__visual">
+            <img src="./assets/rvd.webp" alt="Мобильная мастерская для изготовления РВД на выезде" width="1000" height="1500" loading="lazy">
+            <figcaption>Работа проходит там, где находится техника</figcaption>
+            <a href="#contact" aria-label="Перейти к заявке">↓</a>
+          </figure>
+
+          <div class="timeline__column">
+            <article class="step-card">
+              <span class="step-card__label">03 · Выезд</span>
+              <h3>Согласуйте место и время</h3>
+              <p>Обсудим детали и согласуем удобное время выезда.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-card__label">04 · Работа</span>
+              <h3>Примите результат</h3>
+              <p>Диагностика, ремонт гидравлики или изготовление и замена РВД — по вашей задаче.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="page-shell">
+        <div class="section-heading section-heading--left contact__heading">
+          <p class="overline">Связаться с нами</p>
+          <h2 id="contact-title">Оставить заявку</h2>
+          <p>Заполните детали задачи — укажите технику, место нахождения и нужную услугу.</p>
+        </div>
+
+        <div class="contact__layout">
+          <form class="request-form" data-request-form>
+            <div class="form-grid">
+              <label>
+                <span>Ваше имя</span>
+                <input type="text" name="name" autocomplete="name" placeholder="Например, Алексей" required maxlength="60">
+              </label>
+              <label>
+                <span>Нужная услуга</span>
+                <select name="service" required>
+                  <option value="repair">Выездной ремонт</option>
+                  <option value="rvd">Изготовление и замена РВД</option>
+                  <option value="diagnostics">Диагностика перед покупкой</option>
+                </select>
+              </label>
+              <label>
+                <span>Тип и модель техники</span>
+                <input type="text" name="machine" placeholder="Например, экскаватор JCB" required maxlength="100">
+              </label>
+              <label>
+                <span>Где находится техника</span>
+                <input type="text" name="location" placeholder="Город, район или адрес объекта" required maxlength="120">
+              </label>
+            </div>
+            <label class="form-message">
+              <span>Опишите задачу</span>
+              <textarea name="details" rows="4" placeholder="Что случилось или что нужно проверить" required maxlength="800"></textarea>
+            </label>
+            <button class="button" type="submit">Отправить заявку <span aria-hidden="true">→</span></button>
+          </form>
+
+          <aside class="contact-card" aria-labelledby="contact-card-title">
+            <div data-contact-intro>
+              <h3 id="contact-card-title">Заявка на выезд</h3>
+              <p>Выберите услугу и опишите задачу. Сайт соберёт введённые данные в одно структурированное обращение — скопируйте и отправьте готовое сообщение.</p>
+            </div>
+
+            <div class="contact-card__facts">
+              <p><span>Зона выезда</span>Санкт-Петербург и Ленинградская область</p>
+              <p><span>Формат работы</span>На объекте, в гараже или на площадке</p>
+            </div>
+
+            <div class="request-result" data-request-result hidden>
+              <p class="request-result__title">Ваше сообщение</p>
+              <pre data-request-text tabindex="0"></pre>
+              <div class="request-result__actions">
+                <button class="button" type="button" data-copy-request>Скопировать текст</button>
+              </div>
+              <p class="copy-status" role="status" aria-live="polite" data-copy-status></p>
+            </div>
+
+          </aside>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="page-shell">
+          <div class="site-footer__top">
+            <a class="brand" href="#top" aria-label="Спецсервис — наверх">
+              <svg class="brand__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              <span><span class="brand__name">Спецсервис</span><span class="brand__meta">Выездной ремонт спецтехники</span></span>
+            </a>
+            <nav aria-label="Навигация в подвале">
+              <a href="#services">Услуги</a>
+              <a href="#process">Как работаем</a>
+              <a href="#contact">Заявка</a>
+            </nav>
+            <a class="footer-up" href="#top">Наверх <span aria-hidden="true">↑</span></a>
+          </div>
+          <div class="site-footer__bottom">
+            <p>Демо-версия сайта выездного сервиса спецтехники.</p>
+            <p class="photo-credits">Демо-фото: <a href="https://rsmobileweldingservice.com/heavy-equipment-repair-for-excavator-buckets-and-booms/" target="_blank" rel="noopener noreferrer">RS Mobile Welding Service</a>, <a href="https://mrhose.com.au/" target="_blank" rel="noopener noreferrer">Mr Hose</a>, <a href="https://dttraining.co.nz/resources/how-do-you-check-an-excavator-before-starting-work-daily-inspections-explained/" target="_blank" rel="noopener noreferrer">DT Training</a>.</p>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
